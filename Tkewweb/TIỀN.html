@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function submit() {
+            let tien = parseInt(document.getElementById('tien').value);
+            document.write("so tien ban da nhap la: " + tien*100000)
+        }
+
+    </script>
+    <p> nhap so tien
+        <input type=" text " id="tien"></p>
+        <p> nhap  lai suat
+        <input type="text" id="laisuat"></p>
+    <p> Nhap so nam
+         <input type="text" id="nam"></p>
+    </p>
+        <button onclick="submit()">submit</button>
+</body>
+</html>

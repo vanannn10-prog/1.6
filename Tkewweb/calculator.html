@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <p>Calculator</p>
+    <input type="text" id="so1" value="">
+    <input type="text" id="so2" value=""> <br>
+    <button onclick="tong()">Addition</button>
+    <button onclick="tru()">Subtraction</button>
+    <button onclick="nhan()">Multiplication</button>
+    <button onclick="chia()">Division</button>
+    <p id="result">Kết quả:</p>
+
+
+    <script>
+        function tong(){
+            so1=parseFloat(document.getElementById('so1').value);
+            so2=parseFloat(document.getElementById('so2').value);
+            tong=so1+so2;
+            document.getElementById('result').innerHTML="Kết quả: " + tong;
+        }
+        function tru(){
+            so1=parseFloat(document.getElementById('so1').value);
+            so2=parseFloat(document.getElementById('so2').value);
+            hieu=so1-so2;
+            document.getElementById('result').innerHTML="Kết quả: " + hieu;
+        }
+        function nhan(){
+            so1=parseFloat(document.getElementById('so1').value);
+            so2=parseFloat(document.getElementById('so2').value);
+            tich=so1*so2;
+            document.getElementById('result').innerHTML="Kết quả: " + tich;
+        }
+        function chia(){
+            so1=parseFloat(document.getElementById('so1').value);
+            so2=parseFloat(document.getElementById('so2').value);
+            thuong=so1/so2;
+            document.getElementById('result').innerHTML="Kết quả: " + thuong;
+        }        
+    </script>  
+</body>
+</html>

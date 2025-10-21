@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>
+        Hello <b><span id="person">HCMUE</span></b> there
+    </p>
+    <script type="text/javascript">
+        console.dir(document.getElementById('person'));
+        st = document.getElementById('person').innerHTML;
+        console.log("ST =" + st);
+        alert('Hi there'+ st);
+        document.getElementById('person').innerHTML ='HIENLTH';
+        
+    </script>
+</body>
+</html>

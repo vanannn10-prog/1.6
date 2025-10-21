@@ -1,0 +1,184 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 1.6;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url('/images/wp5579508.png'); 
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    background-attachment: fixed;
+}
+
+
+.content-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 80px; 
+    min-height: calc(100vh - 80px);
+}
+
+.navbar {
+    width: 100%;
+    position: fixed; 
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    background-color: rgba(200, 16, 46, 0.8); 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 50px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.nav-brand {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #F6EB61; 
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #fff; 
+    font-weight: 500;
+    padding: 5px 10px;
+    transition: color 0.3s, border-bottom 0.3s;
+    text-transform: uppercase;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #F6EB61; 
+    border-bottom: 2px solid #F6EB61; 
+}
+
+
+.container {
+    width: 90%;
+    max-width: 700px; 
+    padding: 40px;
+    background-color: rgba(255, 255, 255, 0.90); 
+    backdrop-filter: blur(8px); 
+    border: 2px solid #C8102E; 
+    box-shadow: 0 0 50px rgba(0, 0, 0, 0.5); 
+    border-radius: 12px; 
+    margin: 30px 0;
+    animation: fadeIn 1s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+    border-bottom: 3px solid #00B2A9; 
+    padding-bottom: 10px;
+}
+
+header h1 {
+    font-size: 2.5em;
+    color: #C8102E;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 900;
+    margin: 0;
+}
+
+header p {
+    color: #555;
+    font-style: italic;
+}
+
+.section-title {
+    font-size: 1.6em;
+    font-weight: bold;
+    color: #333;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    border-left: 6px solid #C8102E;
+    padding-left: 15px;
+    text-transform: uppercase;
+}
+
+.section-title i {
+    color: #00B2A9;
+    margin-right: 10px;
+}
+
+.liverpool-info {
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin-top: 20px;
+    background-color: #fefefe;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.liverpool-details {
+    list-style-type: none;
+    padding: 0;
+}
+
+.liverpool-details li {
+    padding: 10px 0;
+    border-bottom: 1px dotted #e0e0e0;
+    font-size: 1.1em;
+    color: #444;
+}
+
+.label-sport {
+    font-weight: bold;
+    color: #C8102E; 
+    display: inline-block;
+    min-width: 200px;
+    margin-right: 10px;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        padding: 10px 20px;
+    }
+    .nav-brand {
+        margin-bottom: 10px;
+    }
+    .nav-links li {
+        margin: 0 10px;
+    }
+    .content-wrapper {
+        padding-top: 120px;
+    }
+    .container {
+        padding: 20px;
+    }
+    header h1 {
+        font-size: 1.8em;
+    }
+    .label-sport {
+        min-width: 140px;
+    }
+}
